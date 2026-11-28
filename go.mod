@@ -2,7 +2,7 @@ module github.com/glebovdev/somafm-cli
 
 go 1.27.0
 
-toolchain go1.27.3
+toolchain go1.27.4
 
 require (
 	github.com/gdamore/tcell/v2 v2.13.8
